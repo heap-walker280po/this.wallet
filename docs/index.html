@@ -111,7 +111,7 @@
             
             <nav>
                 
-                    <h2><a href="index.html">Documentation</a></h2><div class="category"></div>
+                    <h2><a href="index.html">Documentation</a></h2><div class="category"><h3>Modules</h3><ul><li><a href="This.module_Wallet.html">Wallet</a></li></ul><h3>Classes</h3><ul><li><a href="Wallet.html">Wallet</a></li></ul></div>
                 
             </nav>
         </div>
@@ -145,49 +145,59 @@
 
 
     <section>
-        <article><h1>THIS.WALLET</h1>
-<hr>
-<h3>[Project Status : Experimental and Under Development, Subject to Major Changes]</h3>
-<p>The module is in active development, and as such, it is subject to significant changes as we refine our approach and methodologies to best support our goals.
-visit: https://neurons.me to learn more.</p>
-<hr>
-<h1>Crypto Wallets for Me.</h1>
-<p>It acts as a bridge between different wallet platforms (like MetaMask or Coinbase) and your neural network systems, enabling a deeper analytical or interactive layer. This structured data could then be utilized for insights, predictions, or further interactions within your ecosystem, leveraging the power of machine learning.
-this.wallet manages transactional data, account balances, or other financial information, it also formats this data into a structure that is consumable by neural networks for analysis, predictions, or learning purposes.</p>
-<p>Data Formatting Aspect: When interfacing with neurons.me, this.wallet formats transactional or financial data into a neural network-friendly format, aiding in data analysis, pattern recognition, or predictive modeling.</p>
-<p>Here's how this.wallet as an npm package works:</p>
-<p>Modularity and Reusability: As an npm package, this.wallet can be modular, with a well-defined API that allows it to be integrated into any Node.js project. Developers can install it via npm and use its functionality to handle cryptocurrency transactions, wallet management, and data formatting.</p>
-<p>Integration with neurons.me:  its design includes the capability to format data for interaction with neurons.me. This functionality will be clearly documented so that developers understand how to leverage the package fully in their applications, especially if they intend to use it with neurons.me.</p>
-<p>Exposing Data: In applications that integrate this.wallet, the package can expose processed and formatted data, which can then be consumed by neurons.me or similar systems. This functionality is built into this.wallet with clear interfaces and documentation, allowing developers to understand how to access and utilize the formatted data.</p>
-<p>Security and Privacy: Given that this.wallet deals with cryptocurrencies, it's crucial to ensure the highest standards of security and privacy. Ensuring that the package is developed with best practices in encryption, data protection, and secure communication to maintain user trust and integrity.</p>
-<p>By focusing on these aspects, this.wallet is a versatile and valuable npm package that serves not only as a utility for cryptocurrency management but also as a tool for preparing data in a way that's conducive to advanced analysis and processing in neural network environments.</p>
-<hr>
-<h1>About All.This</h1>
-<h2>Modular Data Structures:</h2>
-<p><strong><a href="https://suign.github.io/this.me">this.me</a>  - <a href="https://suign.github.io/this.audio">this.audio</a> - <a href="https://suign.github.io/this.text">this.text</a> - <a href="https://suign.github.io/this.wallet">this.wallet</a> - <a href="https://suign.github.io/this.img">this.img</a> - <a href="https://suign.github.io/Pixels">this.pixel</a> - <a href="https://suign.github.io/be.this">be.this</a> - <a href="https://suign.github.io/this.DOM">this.DOM</a> - <a href="https://suign.github.io/this.env/">this.env</a> - <a href="https://suign.github.io/this.GUI">this.GUI</a> - <a href="https://suign.github.io/this.be">this.be</a> - <a href="https://suign.github.io/this.video">this.video</a> - <a href="https://suign.github.io/this.atom">this.atom</a> - <a href="https://suign.github.io/this.dictionaries/">this.dictionaries</a></strong></p>
-<p><strong>Each module</strong> in <strong><a href="https://neurons.me/all-this">all.this</a></strong> represents a specific <strong>datastructure</strong>. These classes encapsulate the functionalities and <strong>data specific to their domain.</strong></p>
-<h2><strong>Utils</strong></h2>
-<p><strong><a href="https://neurons.me/all-this">all.this</a></strong> not only aggregates these modules but also provides utilities to facilitate the integration, management, and enhancement of these data structures. <strong>For example:</strong></p>
-<p><em>The integration with <a href="https://suign.github.io/cleaker/">cleaker</a> ensures each module instance has a <strong>unique cryptographic identity</strong>, enhancing security and data integrity.</em></p>
-<h3>Neurons.me Ecosystem Glossary:</h3>
-<p>visit: <a href="https://suign.github.io/neurons.me/Glossary">Neurons.me Glossary</a></p>
-<h2>License &amp; Policies</h2>
+        <article><img src="https://suign.github.io/assets/imgs/wallet.crypto-removebg-preview.png" alt="this.wallet" width="244" align="left">
+<h1>This.Wallet for .me</h1>
+<p>Structured data for further interactions within your wallet, leveraging the power of machine learning.</p>
+<p><strong>This.wallet</strong> manages transactional data, account balances, or other financial information, it also formats this data into a structure that is consumable by neural networks for analysis, predictions, or learning purposes.</p>
+<h2>Installation:</h2>
+<pre class="prettyprint source lang-bash"><code>npm install this.wallet
+</code></pre>
+<h3>1. <strong>Class Structure Overview</strong></h3>
 <ul>
-<li>
-<p><strong>License</strong>: MIT License (see LICENSE for details).</p>
+<li><strong><code>Wallet</code> Class</strong>: This class will handle the creation of accounts and the management of different cryptocurrency balances.</li>
+<li><strong><code>Account</code> Class</strong>: Each account will hold addresses and balances for different cryptocurrencies.</li>
+</ul>
+<h3>Example Usage of Wallet with Multiple Blockchains per Account</h3>
+<pre class="prettyprint source lang-javascript"><code>node ./src/example.js
+</code></pre>
+<h3>Example Output</h3>
+<pre class="prettyprint source lang-json"><code>{
+  walletId: '43f2d688fd6e5f0cd7a8f38443bda79cc0175a5f8b71f167deb6d032309b9ad8',
+  accounts: { account001: Account { blockchain: [Object] } }
+}
+</code></pre>
+<h3>Explanation</h3>
+<ol>
+<li><strong>Wallet Structure</strong>:
+<ul>
+<li>The wallet contains <code>accounts</code>, each of which can manage multiple blockchains (Ethereum, Bitcoin, Stellar, etc.).</li>
+</ul>
 </li>
-<li>
-<p><strong>Privacy Policy</strong>: Respects user privacy; no collection/storage of personal data.</p>
+<li><strong>Creating and Managing Accounts</strong>:
+<ul>
+<li><strong><code>createAccount(accountName)</code></strong>: Creates a new account within the wallet.</li>
+</ul>
 </li>
-<li>
-<p><strong>Terms of Usage</strong>: Use responsibly. No guarantees/warranties provided. <a href="https://www.neurons.me/terms-of-use">Terms</a> | <a href="https://www.neurons.me/privacy-policy">Privacy</a>
-<strong>Learn more</strong> at https://neurons.me
-<strong>Author:</strong> SuiGn</p>
-<p><a href="https://neurons.me">By neurons.me</a>
-<img src="https://suign.github.io/neurons.me/neurons_logo.png" alt="neurons.me logo" width="123" height="123" style="width123px; height:123px;"></p>
-</li>
+</ol>
+<h3>Summary</h3>
+<p>This setup allows each account within a wallet to manage multiple blockchains, making it easy to organize and manage your crypto assets. The <code>Wallet</code> class is now capable of creating accounts, initializing new blockchain wallets, and importing existing ones, all under the same account. This approach provides both flexibility and security, with the ability to manage multiple blockchains under one account name.</p>
+<hr>
+<h1>About All.This:</h1>
+<p><strong><a href="https://suign.github.io/this.me">this.me</a>  - <a href="https://suign.github.io/this.audio">this.audio</a> - <a href="https://suign.github.io/this.text">this.text</a> - <a href="https://suign.github.io/this.wallet">this.wallet</a> - <a href="https://suign.github.io/this.img">this.img</a> - <a href="https://suign.github.io/Pixels">this.pixel</a> - <a href="https://suign.github.io/be.this">be.this</a> - <a href="https://suign.github.io/this.DOM">this.DOM</a> - <a href="https://suign.github.io/this.env/">this.env</a> - <a href="https://suign.github.io/this.GUI">this.GUI</a> - <a href="https://suign.github.io/this.be">this.be</a> - <a href="https://suign.github.io/this.video">this.video</a> - <a href="https://suign.github.io/this.atom">this.atom</a> - <a href="https://suign.github.io/this.dictionaries/">this.dictionaries</a></strong></p>
+<p><strong>Each module</strong> in <strong><a href="https://neurons.me/all-this">all.this</a></strong> represents a specific <strong>datastructure</strong>. These classes encapsulate the functionalities and <strong>data specifics to their domain.</strong></p>
+<h2>Neurons.me</h2>
+<h6>License &amp; Policies</h6>
+<ul>
+<li><strong>License</strong>: MIT License (see LICENSE for details).</li>
+<li><strong>Privacy Policy</strong>: Respects user privacy; no collection/storage of personal data.</li>
+<li><strong>Terms of Usage</strong>: Use responsibly. No guarantees/warranties provided.
+<a href="https://www.neurons.me/terms-of-use">Terms</a> | <a href="https://www.neurons.me/privacy-policy">Privacy</a>
+<a href="https://neurons.me">By neurons.me</a>
+<img src="https://suign.github.io/neurons.me/neurons_logo.png" alt="neurons.me logo" width="123" height="123" align="right"></li>
 </ul></article>
     </section>
+
+
 
 
 
@@ -212,10 +222,8 @@ img {
   max-height: 100%;
 }
 </style>
-<div class="center-div">
-  <img src="https://suign.github.io/neurons.me/neurons_logo.png" alt="Witness our Seal.">
-</div>
-<a href="http://neurons.me" target="_blank">neurons.me</a>
+
+<a href="http://neurons.me" target="_blank">By neurons.me</a>
                     </p>
                 </div>
             </footer>
